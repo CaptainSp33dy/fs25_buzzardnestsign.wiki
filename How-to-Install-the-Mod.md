@@ -1,4 +1,4 @@
-How to Install
+# How to Install
 
 To install the mod, you can download the mod from the release page on the link -> [fs25 buzzard nest sign](https://github.com/CaptainSp33dy/fs25-buzzard-nest-sign/releases/tag/v1)
 
